@@ -1,0 +1,5 @@
+# data stays local
+*.csv
+.env
+__pycache__/
+.ipynb_checkpoints/
